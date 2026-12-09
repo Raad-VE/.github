@@ -49,8 +49,8 @@ VE uses small local models alongside a large cloud model. A router sends each re
 ```mermaid
 flowchart LR
     U([User request]) --> R{Router}
-    R -->|frequent or sensitive| S["**Specialists**<br/>small local models<br/>on your servers, laptops, field tablets"]
-    R -->|complex reasoning| C["**Strategist**<br/>large cloud reasoning model"]
+    R -->|frequent or sensitive| S["Specialists<br/>small local models<br/>on your servers, laptops, field tablets"]
+    R -->|complex reasoning| C["Strategist<br/>large cloud reasoning model"]
     C -. teaches .-> S
 ```
 
